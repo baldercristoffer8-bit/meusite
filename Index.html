@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Plásticos, BPA e Uso do Micro-ondas</title>
+  <style>
+    :root{
+      --bg:#f5f7fb;
+      --card:#ffffff;
+      --accent:#0077e6;
+      --muted:#6b7280;
+      --danger:#ff4d4f;
+      --gold:#ffc107;
+      --radius:12px;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:var(--bg);
+      color:#172033;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+
+    header{
+      background:linear-gradient(90deg,var(--accent),#005bb5);
+      color:#fff;
+      padding:28px 16px;
+      text-align:center;
+    }
+
+    header h1{margin:0;font-size:1.6rem;letter-spacing:-0.3px}
+    header p{margin:6px 0 0;color:rgba(255,255,255,0.9)}
+
+    main{
+      max-width:920px;
+      margin:20px auto;
+      padding:0 16px 60px;
+    }
+
+    .card{
+      background:var(--card);
+      border-radius:var(--radius);
+      padding:20px;
+      box-shadow:0 6px 18px rgba(20,30,40,0.06);
+      margin-bottom:20px;
+    }
+
+    h2{margin:0 0 8px 0;font-size:1.15rem}
+    h3{margin:12px 0 6px 0;font-size:1rem;color:#0f1724}
+
+    p{margin:0 0 12px 0;color:var(--muted)}
+    ul{margin:6px 0 12px 18px;color:var(--muted)}
+    li{margin:6px 0}
+
+    .alert{
+      background:#fff0f0;
+      border-left:5px solid var(--danger);
+      padding:10px 12px;
+      border-radius:8px;
+      color:#6b1b1b;
+      margin-top:8px;
+    }
+
+    .badge{
+      display:inline-block;
+      padding:6px 10px;
+      background:#eef6ff;
+      color:var(--accent);
+      border-radius:999px;
+      font-weight:600;
+      font-size:0.85rem;
+      margin-right:8px;
+    }
+
+    .myth{
+      background:#fffaf1;
+      border-left:5px solid var(--gold);
+      padding:12px;
+      border-radius:8px;
+      margin:10px 0;
+      color:#4a2f00;
+    }
+
+    footer{
+      text-align:center;
+      color:#fff;
+      background:#0f1724;
+      padding:18px;
+      border-radius:8px;
+      max-width:920px;
+      margin:18px auto 40px;
+    }
+
+    /* responsive */
+    @media (min-width:900px){
+      header{padding:36px 16px}
+      .card{padding:28px}
+      main{padding:0}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Plásticos, Alimentos, BPA e Micro-ondas</h1>
+    <p>Guia informativo — mitos, verdades e boas práticas</p>
+  </header>
+
+  <main>
+    <section class="card" aria-labelledby="plastico-title">
+      <h2 id="plastico-title">Plástico em Contato com Alimentos</h2>
+      <p>
+        O plástico é amplamente usado para armazenar e transportar alimentos. Nem todo plástico é igual — alguns tipos são mais seguros para alimentos do que outros
+        e o comportamento altera com calor, tempo de uso e desgaste.
+      </p>
+
+      <h3>Principais tipos e observações</h3>
+      <ul>
+        <li><strong>PET (1):</strong> comum em garrafas de água e refrigerante. Não é pensado para reuso constante com aquecimento.</li>
+        <li><strong>HDPE (2) e LDPE (4):</strong> usados em embalagens e sacos — geralmente estáveis, mas não indicados para aquecer por longos períodos.</li>
+        <li><strong>PP (5):</strong> um dos melhores para contato com alimentos e micro-ondas (quando identificado como próprio para micro-ondas).</li>
+        <li><strong>PC / Plásticos nº 7:</strong> categoria "outros" que pode incluir policarbonato — historicamente associado ao bisfenol A (BPA).</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="bpa-title">
+      <h2 id="bpa-title">O que é Bisfenol A (BPA)?</h2>
+      <p>
+        O BPA é um composto usado na fabricação de certos plásticos e resinas epóxi. Pode migrar para alimentos ou bebidas em condições de calor, desgaste ou contato com gorduras.
+      </p>
+
+      <div class="alert" role="status">
+        <strong>Atenção:</strong> o BPA é classificado como disruptor endócrino — estudos associam exposição crônica a efeitos sobre hormônios, desenvolvimento e metabolismo.
+      </div>
+
+      <h3>Como reduzir a exposição</h3>
+      <ul>
+        <li>Escolha produtos com selo <strong>BPA Free</strong>.</li>
+        <li>Evite aquecer alimentos em recipientes plásticos antigos, riscados ou sem indicação de micro-ondas.</li>
+        <li>Prefira vidro, cerâmica ou aço inox para armazenar e aquecer alimentos.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="micro-title">
+      <h2 id="micro-title">Uso do Micro-ondas com Plásticos</h2>
+      <p>
+        Aquecer alimentos no micro-ondas em embalagens plásticas pode ser seguro somente se o recipiente for identificado como próprio para micro-ondas e estiver em bom estado.
+      </p>
+
+      <h3>Recomendações práticas</h3>
+      <ul>
+        <li>✔ Use apenas recipientes que informam explicitamente "próprio para micro-ondas".</li>
+        <li>✔ Evite sacos, potes descartáveis e potes plásticos finos (como os de marmita descartável).</li>
+        <li>❌ Não utilize tampas vedadas hermeticamente — deixe uma fresta para escapar o vapor.</li>
+        <li>✔ Se possível, aqueça em vidro ou cerâmica e transfira o alimento para plástico só após esfriar.</li>
+      </ul>
+
+      <div class="alert" role="note">
+        Evite plásticos com aparência opaca, muito riscados, amarelados ou deformados — são mais propensos a liberar substâncias.
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="mitos-title">
+      <h2 id="mitos-title">Mitos e Verdades</h2>
+
+      <div class="myth">
+        <strong>MITO:</strong> "Micro-ondas deixa a comida radioativa."<br>
+        <strong>VERDADE:</strong> Micro-ondas aquece por meio da agitação de moléculas polares (como água). Não há emissão de radioatividade.
+      </div>
+
+      <div class="myth">
+        <strong>MITO:</strong> "Todo plástico libera BPA."<br>
+        <strong>VERDADE:</strong> Nem todo plástico contém BPA. Muitos recipientes atuais são fabricados <em>BPA-free</em>. O risco depende do tipo de resina.
+      </div>
+
+      <div class="myth">
+        <strong>MITO:</strong> "Se o plástico for rígido, é sempre seguro."<br>
+        <strong>VERDADE:</strong> A segurança depende da composição química, não apenas da rigidez do material.
+      </div>
+
+      <div class="myth">
+        <strong>MITO:</strong> "Tampa no micro-ondas sempre explode."<br>
+        <strong>VERDADE:</strong> Explosões ocorrem por pressão interna acumulada; deixando uma fresta ou usando tampas próprias evita o problema.
+      </div>
+
+      <div class="myth">
+        <strong>MITO:</strong> "Plástico quente sempre libera toxinas."<br>
+        <strong>VERDADE:</strong> Aquecimento em plástico inapropriado ou danificado aumenta a migração — mas plásticos adequados e em boas condições têm risco muito menor.
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="faqs-title">
+      <h2 id="faqs-title">Perguntas rápidas</h2>
+      <ul>
+        <li><strong>Posso reutilizar garrafas PET?</strong> Melhor evitar o reuso prolongado e aquecer nelas.</li>
+        <li><strong>Plástico com símbolo do micro-ondas é 100% seguro?</strong> Geralmente sim, se estiver em bom estado — mas vidro é preferível.</li>
+        <li><strong>Como identificar o tipo do plástico?</strong> Procure o símbolo de reciclagem com o número no fundo do recipiente.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 • Guia de Segurança Alimentar — Informações educativas, não substituem orientação profissional.
+  </footer>
+</body>
+</html><!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Plásticos, BPA e Uso do Micro-ondas</title>
+  <style>
+    :root{
+      --bg:#f5f7fb;
+      --card:#ffffff;
+      --accent:#0077e6;
+      --muted:#6b7280;
+      --danger:#ff4d4f;
+      --gold:#ffc107;
+      --radius:12px;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:var(--bg);
+      color:#172033;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+
+    header{
+      background:linear-gradient(90deg,var(--accent),#005bb5);
+      color:#fff;
+      padding:28px 16px;
+      text-align:center;
+    }
+
+    header h1{margin:0;font-size:1.6rem;letter-spacing:-0.3px}
+    header p{margin:6px 0 0;color:rgba(255,255,255,0.9)}
+
+    main{
+      max-width:920px;
+      margin:20px auto;
+      padding:0 16px 60px;
+    }
+
+    .card{
+      background:var(--card);
+      border-radius:var(--radius);
+      padding:20px;
+      box-shadow:0 6px 18px rgba(20,30,40,0.06);
+      margin-bottom:20px;
+    }
+
+    h2{margin:0 0 8px 0;font-size:1.15rem}
+    h3{margin:12px 0 6px 0;font-size:1rem;color:#0f1724}
+
+    p{margin:0 0 12px 0;color:var(--muted)}
+    ul{margin:6px 0 12px 18px;color:var(--muted)}
+    li{margin:6px 0}
+
+    .alert{
+      background:#fff0f0;
+      border-left:5px solid var(--danger);
+      padding:10px 12px;
+      border-radius:8px;
+      color:#6b1b1b;
+      margin-top:8px;
+    }
+
+    .badge{
+      display:inline-block;
+      padding:6px 10px;
+      background:#eef6ff;
+      color:var(--accent);
+      border-radius:999px;
+      font-weight:600;
+      font-size:0.85rem;
+      margin-right:8px;
+    }
+
+    .myth{
+      background:#fffaf1;
+      border-left:5px solid var(--gold);
+      padding:12px;
+      border-radius:8px;
+      margin:10px 0;
+      color:#4a2f00;
+    }
+
+    footer{
+      text-align:center;
+      color:#fff;
+      background:#0f1724;
+      padding:18px;
+      border-radius:8px;
+      max-width:920px;
+      margin:18px auto 40px;
+    }
+
+    /* responsive */
+    @media (min-width:900px){
+      header{padding:36px 16px}
+      .card{padding:28px}
+      main{padding:0}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Plásticos, Alimentos, BPA e Micro-ondas</h1>
+    <p>Guia informativo — mitos, verdades e boas práticas</p>
+  </header>
+
+  <main>
+    <section class="card" aria-labelledby="plastico-title">
+      <h2 id="plastico-title">Plástico em Contato com Alimentos</h2>
+      <p>
+        O plástico é amplamente usado para armazenar e transportar alimentos. Nem todo plástico é igual — alguns tipos são mais seguros para alimentos do que outros
+        e o comportamento altera com calor, tempo de uso e desgaste.
+      </p>
+
+      <h3>Principais tipos e observações</h3>
+      <ul>
+        <li><strong>PET (1):</strong> comum em garrafas de água e refrigerante. Não é pensado para reuso constante com aquecimento.</li>
+        <li><strong>HDPE (2) e LDPE (4):</strong> usados em embalagens e sacos — geralmente estáveis, mas não indicados para aquecer por longos períodos.</li>
+        <li><strong>PP (5):</strong> um dos melhores para contato com alimentos e micro-ondas (quando identificado como próprio para micro-ondas).</li>
+        <li><strong>PC / Plásticos nº 7:</strong> categoria "outros" que pode incluir policarbonato — historicamente associado ao bisfenol A (BPA).</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="bpa-title">
+      <h2 id="bpa-title">O que é Bisfenol A (BPA)?</h2>
+      <p>
+        O BPA é um composto usado na fabricação de certos plásticos e resinas epóxi. Pode migrar para alimentos ou bebidas em condições de calor, desgaste ou contato com gorduras.
+      </p>
+
+      <div class="alert" role="status">
+        <strong>Atenção:</strong> o BPA é classificado como disruptor endócrino — estudos associam exposição crônica a efeitos sobre hormônios, desenvolvimento e metabolismo.
+      </div>
+
+      <h3>Como reduzir a exposição</h3>
+      <ul>
+        <li>Escolha produtos com selo <strong>BPA Free</strong>.</li>
+        <li>Evite aquecer alimentos em recipientes plásticos antigos, riscados ou sem indicação de micro-ondas.</li>
+        <li>Prefira vidro, cerâmica ou aço inox para armazenar e aquecer alimentos.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="micro-title">
+      <h2 id="micro-title">Uso do Micro-ondas com Plásticos</h2>
+      <p>
+        Aquecer alimentos no micro-ondas em embalagens plásticas pode ser seguro somente se o recipiente for identificado como próprio para micro-ondas e estiver em bom estado.
+      </p>
+
+      <h3>Recomendações práticas</h3>
+      <ul>
+        <li>✔ Use apenas recipientes que informam explicitamente "próprio para micro-ondas".</li>
+        <li>✔ Evite sacos, potes descartáveis e potes plásticos finos (como os de marmita descartável).</li>
+        <li>❌ Não utilize tampas vedadas hermeticamente — deixe uma fresta para escapar o vapor.</li>
+        <li>✔ Se possível, aqueça em vidro ou cerâmica e transfira o alimento para plástico só após esfriar.</li>
+      </ul>
+
+      <div class="alert" role="note">
+        Evite plásticos com aparência opaca, muito riscados, amarelados ou deformados — são mais propensos a liberar substâncias.
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="mitos-title">
+      <h2 id="mitos-title">Mitos e Verdades</h2>
+
+      <div class="myth">
+        <strong>MITO:</strong> "Micro-ondas deixa a comida radioativa."<br>
+        <strong>VERDADE:</strong> Micro-ondas aquece por meio da agitação de moléculas polares (como água). Não há emissão de radioatividade.
+      </div>
+
+      <div class="myth">
+        <strong>MITO:</strong> "Todo plástico libera BPA."<br>
+        <strong>VERDADE:</strong> Nem todo plástico contém BPA. Muitos recipientes atuais são fabricados <em>BPA-free</em>. O risco depende do tipo de resina.
+      </div>
+
+      <div class="myth">
+        <strong>MITO:</strong> "Se o plástico for rígido, é sempre seguro."<br>
+        <strong>VERDADE:</strong> A segurança depende da composição química, não apenas da rigidez do material.
+      </div>
+
+      <div class="myth">
+        <strong>MITO:</strong> "Tampa no micro-ondas sempre explode."<br>
+        <strong>VERDADE:</strong> Explosões ocorrem por pressão interna acumulada; deixando uma fresta ou usando tampas próprias evita o problema.
+      </div>
+
+      <div class="myth">
+        <strong>MITO:</strong> "Plástico quente sempre libera toxinas."<br>
+        <strong>VERDADE:</strong> Aquecimento em plástico inapropriado ou danificado aumenta a migração — mas plásticos adequados e em boas condições têm risco muito menor.
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="faqs-title">
+      <h2 id="faqs-title">Perguntas rápidas</h2>
+      <ul>
+        <li><strong>Posso reutilizar garrafas PET?</strong> Melhor evitar o reuso prolongado e aquecer nelas.</li>
+        <li><strong>Plástico com símbolo do micro-ondas é 100% seguro?</strong> Geralmente sim, se estiver em bom estado — mas vidro é preferível.</li>
+        <li><strong>Como identificar o tipo do plástico?</strong> Procure o símbolo de reciclagem com o número no fundo do recipiente.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 • Guia de Segurança Alimentar — Informações educativas, não substituem orientação profissional.
+  </footer>
+</body>
+</html>
